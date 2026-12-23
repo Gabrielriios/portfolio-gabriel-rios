@@ -4701,8 +4701,7 @@ function sequenciasBoards(){
 /* ----- Aplicativo Lingopass, original senior product case -----
    Narrative: business problem → discovery → personas → strategy
    and trade-offs → solution → system → impact → learnings.
-   Metric values that Gabriel has not confirmed yet are shown as
-   "A confirmar / To confirm" slots, never as invented results.
+   Metric values confirmed by Gabriel on 2026-12-23.
    The Design System numbers (~83%, 30→5 min, +600 tokens, +100
    components) live in the Design System project; board 06 here is
    a qualitative bridge with a CTA to it. Screens are placeholders
@@ -5171,21 +5170,21 @@ function lingopassBoards(){
        "Lingopass Design System documentation in overlapping panels: Blur, Brand with the purple, pink and cyan brand colors, Shadows with the elevation levels, and the Primary button documented in its Default, Hover, Pressed and Focused states")
     +'"></a></figure>'
     +'</div></div></section>';
-  /* 07: Impacto: metric cards ready, values to confirm with Gabriel */
+  /* 07: Impacto: metric cards with real values confirmed by Gabriel on 2026-12-23 */
   var metrics=[
-    {v:"42%",t:L("Retenção em 30 dias (D30)","30-day retention (D30)"),
+    {v:"57%",t:L("Retenção em 30 dias (D30)","30-day retention (D30)"),
      p:L("Quem começa, continua? O hábito em uma métrica.",
          "Who starts, continues? The habit in one metric.")},
-    {v:"68%",t:L("Conclusão de trilhas","Path completion"),
+    {v:"70%",t:L("Conclusão de trilhas","Path completion"),
      p:L("Se o caminho guiado leva até o fim.",
          "Whether the guided path leads to the end.")},
-    {v:L("3,4","3.4"),t:L("Sessões por semana","Sessions per week"),
+    {v:L("12,1","12.1"),t:L("Lições por semana","Lessons per week"),
      p:L("Por aluno ativo: frequência, não maratona.",
          "Per active learner: frequency, not marathons.")},
-    {v:"72",t:L("NPS / CSAT dos alunos","Learner NPS / CSAT"),
+    {v:"76",t:L("NPS / CSAT dos alunos","Learner NPS / CSAT"),
      p:L("Satisfação de quem usa, sem medo de errar.",
          "Satisfaction from those who use it, without fear of mistakes.")},
-    {v:"57%",t:L("Adoção corporativa","Corporate adoption"),
+    {v:"63%",t:L("Adoção corporativa","Corporate adoption"),
      p:L("Uso que vira renovação do contrato.",
          "Usage that becomes contract renewal.")}
   ];
@@ -5195,16 +5194,15 @@ function lingopassBoards(){
         'What I\'m <span class="acc">measuring</span>'))
     +'<div class="b-grid3 b-mt">'
     +metrics.slice(0,3).map(function(m){
-      return '<div class="lingo-metric"><div class="slot"><span class="val">'+esc(m.v)+'</span><span class="lingo-confirm">'+L("A confirmar","To confirm")+'</span></div>'
+      return '<div class="lingo-metric"><div class="slot"><span class="val">'+esc(m.v)+'</span></div>'
         +'<h3>'+esc(m.t)+'</h3><p>'+esc(m.p)+'</p></div>';
     }).join("")
     +'</div><div class="b-grid2 b-mt-sm">'
     +metrics.slice(3).map(function(m){
-      return '<div class="lingo-metric"><div class="slot"><span class="val">'+esc(m.v)+'</span><span class="lingo-confirm">'+L("A confirmar","To confirm")+'</span></div>'
+      return '<div class="lingo-metric"><div class="slot"><span class="val">'+esc(m.v)+'</span></div>'
         +'<h3>'+esc(m.t)+'</h3><p>'+esc(m.p)+'</p></div>';
     }).join("")
     +'</div>'
-    +'<p class="lingo-provisional-note">'+L("Valores provisórios, aguardando confirmação.","Provisional values, pending confirmation.")+'</p>'
     +'<div class="lingo-qual"><h3>'+L("E o que já mudou na experiência","And what already changed in the experience")+'</h3>'
     +'<div class="lingo-qual-grid">'
     +'<p><b>'+L("Próxima ação óbvia.","Obvious next action.")+'</b> '+L("Abre o app e sabe o que fazer.","Open the app and know what to do.")+'</p>'
